@@ -1,0 +1,228 @@
+Build Complete Mobile App “Post Hub by Latest” (Shradhanjali Card Maker)
+‎
+‎PROMPT:
+‎I want you to build a complete, production-ready mobile application named “Post Hub by Latest”.
+‎It should be a Shradhanjali / Tribute Card Maker app, extremely simple, clean, phone-friendly, and usable by any normal user without training.
+‎Build this app EXACTLY as described below.
+‎
+‎
+‎---
+‎
+‎📱 APP PURPOSE
+‎
+‎Users should be able to create Shradhanjali Cards, Tribute Cards, Besnu / Condolence Cards, Death Anniversary Posts, etc. using ready templates.
+‎User selects template → inserts photo → fills text → sees preview → exports → saves → shares.
+‎
+‎
+‎---
+‎
+‎🔥 MANDATORY MOBILE APP FEATURES
+‎
+‎1) Splash & App Identity
+‎
+‎App Name: Post Hub by Latest
+‎
+‎Splash screen with logo
+‎
+‎Calm color theme (grey, white, black, gold accents)
+‎
+‎
+‎
+‎---
+‎
+‎2) Home Screen
+‎
+‎Categories tiles:
+‎
+‎Shradhanjali
+‎
+‎Tribute
+‎
+‎Besnu
+‎
+‎Death Anniversary
+‎
+‎Memorial Posts
+‎
+‎
+‎Big main button: Create New Card
+‎
+‎Language switch: Gujarati / English
+‎
+‎
+‎
+‎---
+‎
+‎3) Template Gallery
+‎
+‎Show templates in grid view
+‎
+‎Each template has: preview, category tag, language tag
+‎
+‎15–25 sample templates added by default
+‎
+‎Template structure includes:
+‎
+‎Background image
+‎
+‎Photo placeholder coordinates
+‎
+‎Text placeholder coordinates
+‎
+‎
+‎
+‎
+‎---
+‎
+‎4) Photo Upload & Edit
+‎
+‎Select image from phone gallery
+‎
+‎Crop (portrait / square)
+‎
+‎Zoom / Rotate
+‎
+‎Oval/Round mask for shradhanjali photos
+‎
+‎Black & White / Grayscale filter
+‎
+‎Auto-enhance mode
+‎
+‎
+‎
+‎---
+‎
+‎5) User Input Form
+‎
+‎Fields must include:
+‎
+‎Full Name
+‎
+‎Age (optional)
+‎
+‎Father/Husband of (optional)
+‎
+‎Date of Death
+‎
+‎Message / Prayer line
+‎
+‎Address / Village
+‎
+‎Contact number (optional)
+‎
+‎
+‎All fields optional except Name.
+‎
+‎
+‎---
+‎
+‎6) Live Preview Screen
+‎
+‎Show exact final card
+‎
+‎Allow edits:
+‎
+‎Change text size
+‎
+‎Change text alignment
+‎
+‎Toggle decorative elements (diya, garland, flowers, candle, ribbon)
+‎
+‎
+‎Ensure exported file = preview resolution (no distortion)
+‎
+‎
+‎
+‎---
+‎
+‎7) Export / Share
+‎
+‎User must be able to:
+‎
+‎Save card to gallery (PNG high quality, 1080×1920)
+‎
+‎Share to:
+‎
+‎WhatsApp
+‎
+‎Facebook
+‎
+‎Instagram
+‎
+‎Messenger
+‎
+‎Share via link/button
+‎
+‎
+‎
+‎
+‎---
+‎
+‎8) Saved Cards / History
+‎
+‎Store recent 20 cards locally
+‎
+‎Allow re-edit
+‎
+‎Allow delete
+‎
+‎
+‎
+‎---
+‎
+‎9) Settings Page
+‎
+‎Language (Gujarati / English)
+‎
+‎Contact & Support
+‎
+‎Terms & Privacy (add dummy links)
+‎
+‎Version display
+‎
+‎Ads ON/OFF (boolean from admin panel)
+‎
+‎
+‎
+‎---
+‎
+‎🔧 TECH REQUIREMENTS
+‎
+‎Must be built in Flutter (latest version)
+‎
+‎Must run on Android & iOS
+‎
+‎Must run on Replit (Flutter web build for preview)
+‎
+‎Use clean MVVM or Provider architecture
+‎
+‎Templates stored in /assets/templates folder
+‎
+‎Local storage using shared_preferences / sqflite
+‎
+‎Output: Full project zip + instructions
+‎
+‎
+‎
+‎---
+‎
+‎📦 DELIVERABLES
+‎
+‎Full Flutter codebase
+‎
+‎Ready-to-run on Replit
+‎
+‎Assets folder
+‎
+‎README with:
+‎
+‎How to run on Replit
+‎
+‎How to build APK
+‎
+‎How to add more templates
+‎
+‎How to change text positions
+‎
+‎
+‎No explanation, just the final working app code
